@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Path to Freedom | Recovery & Healing</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        .gradient-bg {
+            background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .hero-pattern {
+            background-color: #1e3a8a;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'%3E%3Cg fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.05'%3E%3Cpath opacity='.5' d='M96 95h4v1h-4v4h-1v-4h-9v4h-1v-4h-9v4h-1v-4h-9v4h-1v-4h-9v4h-1v-4h-9v4h-1v-4h-9v4h-1v-4h-9v4h-1v-4h-9v4h-1v-4H0v-1h15v-9H0v-1h15v-9H0v-1h15v-9H0v-1h15v-9H0v-1h15v-9H0v-1h15v-9H0v-1h15v-9H0v-1h15v-9H0v-1h15V0h1v15h9V0h1v15h9V0h1v15h9V0h1v15h9V0h1v15h9V0h1v15h9V0h1v15h9V0h1v15h9V0h1v15h4v1h-4v9h4v1h-4v9h4v1h-4v9h4v1h-4v9h4v1h-4v9h4v1h-4v9h4v1h-4v9h4v1h-4v9h4v1h-4v9h4v1h-4v9h4v1h-4v9h4v1h-4v9h4v1h-4v9h4v1h-4v9h4v1h-4v9h4v1h-4v9zm-1 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-9-10h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm9-10v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-9-10h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm9-10v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-9-10h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm9-10v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-9-10h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+
+        .tab-active {
+            border-bottom: 3px solid #3b82f6;
+            color: #1e3a8a;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-white/80 backdrop-blur-md shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="flex items-center">
+                    <span class="text-2xl font-bold text-blue-900">FREEDOM<span class="text-blue-500">PATH</span></span>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#struggling" class="text-slate-600 hover:text-blue-600 transition">For Him</a>
+                    <a href="#betrayed" class="text-slate-600 hover:text-blue-600 transition">For Her</a>
+                    <a href="#community" class="text-slate-600 hover:text-blue-600 transition">Community</a>
+                    <a href="#resources" class="text-slate-600 hover:text-blue-600 transition">Resources</a>
+                </div>
+                <div>
+                    <a href="#get-help" class="bg-blue-600 text-white px-5 py-2 rounded-full font-semibold hover:bg-blue-700 transition shadow-lg">Get Help Now</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative pt-32 pb-20 md:pt-48 md:pb-32 hero-pattern text-white overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
+            <h1 class="text-4xl md:text-6xl font-extrabold mb-6 tracking-tight">
+                Freedom is not just a dream.<br><span class="text-blue-300">It is a path.</span>
+            </h1>
+            <p class="text-lg md:text-xl text-blue-100 max-w-2xl mx-auto mb-10 leading-relaxed">
+                Step out of the shadows and into the light. We provide the tools, the community, and the grace needed to heal from pornography addiction and betrayal trauma.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <button onclick="scrollToId('struggling')" class="bg-white text-blue-900 px-8 py-3 rounded-lg font-bold hover:bg-blue-50 transition shadow-xl">I am struggling</button>
+                <button onclick="scrollToId('betrayed')" class="bg-blue-500 text-white px-8 py-3 rounded-lg font-bold hover:bg-blue-600 transition border border-blue-400 shadow-xl">My spouse is struggling</button>
+            </div>
+        </div>
+        <!-- Decorative Circle -->
+        <div class="absolute -bottom-24 -left-24 w-96 h-96 bg-blue-500/20 rounded-full blur-3xl"></div>
+    </header>
+
+    <!-- The 5 Steps Section -->
+    <section id="struggling" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mb-4">5 Steps to Freedom</h2>
+                <p class="text-slate-600 max-w-2xl mx-auto">Based on the proven Pure Desire model for breaking the cycle of addiction.</p>
+            </div>
+            
+            <div class="grid md:grid-cols-5 gap-8">
+                <div class="text-center p-6 rounded-2xl bg-blue-50 hover:shadow-md transition">
+                    <div class="w-12 h-12 bg-blue-600 text-white rounded-full flex items-center justify-center text-xl font-bold mx-auto mb-4 shadow-lg">1</div>
+                    <h3 class="font-bold text-lg mb-2">Shut the Door</h3>
+                    <p class="text-sm text-slate-600 italic">Eliminate immediate access and triggers.</p>
+                </div>
+                <div class="text-center p-6 rounded-2xl bg-blue-50 hover:shadow-md transition">
+                    <div class="w-12 h-12 bg-blue-600 text-white rounded-full flex items-center justify-center text-xl font-bold mx-auto mb-4 shadow-lg">2</div>
+                    <h3 class="font-bold text-lg mb-2">Close Loopholes</h3>
+                    <p class="text-sm text-slate-600 italic">Address "slippery slope" behaviors.</p>
+                </div>
+                <div class="text-center p-6 rounded-2xl bg-blue-50 hover:shadow-md transition">
+                    <div class="w-12 h-12 bg-blue-600 text-white rounded-full flex items-center justify-center text-xl font-bold mx-auto mb-4 shadow-lg">3</div>
+                    <h3 class="font-bold text-lg mb-2">Go On Offense</h3>
+                    <p class="text-sm text-slate-600 italic">Replace old habits with life-giving ones.</p>
+                </div>
+                <div class="text-center p-6 rounded-2xl bg-blue-50 hover:shadow-md transition">
+                    <div class="w-12 h-12 bg-blue-600 text-white rounded-full flex items-center justify-center text-xl font-bold mx-auto mb-4 shadow-lg">4</div>
+                    <h3 class="font-bold text-lg mb-2">True Accountability</h3>
+                    <p class="text-sm text-slate-600 italic">Shared journey with a safe group.</p>
+                </div>
+                <div class="text-center p-6 rounded-2xl bg-blue-50 hover:shadow-md transition">
+                    <div class="w-12 h-12 bg-blue-600 text-white rounded-full flex items-center justify-center text-xl font-bold mx-auto mb-4 shadow-lg">5</div>
+                    <h3 class="font-bold text-lg mb-2">Emergency Plan</h3>
+                    <p class="text-sm text-slate-600 italic">Be prepared for the moments of crisis.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Heartwork Section (Proven Men) -->
+    <section class="py-20 gradient-bg text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="md:w-1/2">
+                    <h2 class="text-3xl md:text-4xl font-bold mb-6">Doing the "Heartwork"</h2>
+                    <p class="text-lg mb-8 opacity-90">
+                        Recovery is more than just stopping a behavior; it's about shifting your desires. The <strong>PROVEN</strong> acronym helps you stay on course daily:
+                    </p>
+                    <ul class="space-y-4">
+                        <li class="flex items-start gap-3">
+                            <span class="font-bold text-2xl text-blue-300">P</span>
+                            <div><strong>Passionate</strong> for God today, not for yourself.</div>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="font-bold text-2xl text-blue-300">R</span>
+                            <div><strong>Repentant</strong> spirit when you mess up.</div>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="font-bold text-2xl text-blue-300">O</span>
+                            <div><strong>Open</strong> and honest with your wife and brothers.</div>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="font-bold text-2xl text-blue-300">V</span>
+                            <div><strong>Victorious</strong> living instead of compromise.</div>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="font-bold text-2xl text-blue-300">E</span>
+                            <div><strong>Eternal</strong> perspective on your choices.</div>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="font-bold text-2xl text-blue-300">N</span>
+                            <div><strong>Networked</strong> and connected, not isolated.</div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="md:w-1/2 grid grid-cols-2 gap-4">
+                    <div class="bg-white/10 p-8 rounded-2xl border border-white/20">
+                        <h4 class="text-4xl font-bold mb-2">64%</h4>
+                        <p class="text-sm opacity-80">of Christian men struggle monthly. You are not alone.</p>
+                    </div>
+                    <div class="bg-white/10 p-8 rounded-2xl border border-white/20">
+                        <h4 class="text-4xl font-bold mb-2">12</h4>
+                        <p class="text-sm opacity-80">Week study to rewire your heart and mind.</p>
+                    </div>
+                    <div class="bg-white/10 p-8 rounded-2xl border border-white/20 col-span-2">
+                        <h4 class="text-xl font-bold mb-2 italic">"Shame thrives in secret. Freedom lives in the light."</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Betrayal Trauma Section -->
+    <section id="betrayed" class="py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row-reverse items-center gap-12">
+                <div class="md:w-1/2">
+                    <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mb-6">Healing from Betrayal</h2>
+                    <p class="text-lg text-slate-600 mb-8">
+                        If you have experienced betrayal due to a spouse's sexual behavior, the devastation is real. It is not just a "bad habit"—it is an attachment threat that shatters your sense of reality.
+                    </p>
+                    <div class="space-y-6">
+                        <div class="flex gap-4">
+                            <div class="mt-1"><i class="fas fa-key text-blue-600 text-xl"></i></div>
+                            <div>
+                                <h4 class="font-bold">It is not about you.</h4>
+                                <p class="text-slate-600 text-sm">The addiction is a reflection of his struggle, not your adequacy or beauty.</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-4">
+                            <div class="mt-1"><i class="fas fa-heart text-rose-500 text-xl"></i></div>
+                            <div>
+                                <h4 class="font-bold">Boundaries are good.</h4>
+                                <p class="text-slate-600 text-sm">Creating safety for yourself is the first step toward any possible reconciliation.</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-4">
+                            <div class="mt-1"><i class="fas fa-clock text-blue-600 text-xl"></i></div>
+                            <div>
+                                <h4 class="font-bold">Healing takes time.</h4>
+                                <p class="text-slate-600 text-sm">There is no "forgive and forget" shortcut. Genuine trust is built on radical transparency over time.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="md:w-1/2">
+                    <div class="glass-card p-8 rounded-3xl shadow-2xl border-l-8 border-blue-600">
+                        <h3 class="text-2xl font-bold mb-6 text-blue-900">Truth vs. Trickle-Truth</h3>
+                        <p class="text-slate-700 mb-4">Research shows that "Discovery" (finding out) and "Trickle-Truth" (getting bits of truth over time) are more traumatizing than voluntary Disclosure.</p>
+                        <div class="bg-blue-50 p-6 rounded-xl border border-blue-100 mb-6">
+                            <h5 class="font-bold text-blue-800 mb-2">Why Voluntary Disclosure Matters:</h5>
+                            <p class="text-sm text-blue-700 italic">"While painful, disclosure can act as a foundation stone for rebuilding trust because he chose honesty over self-protection."</p>
+                        </div>
+                        <button class="w-full py-4 bg-slate-900 text-white rounded-xl font-bold hover:bg-slate-800 transition">View Resources for Spouses</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Church Without Curtains Section -->
+    <section id="community" class="py-20 bg-white">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl md:text-5xl font-bold text-slate-900 mb-8">A Church Without Curtains</h2>
+            <p class="text-xl text-slate-600 mb-12 italic leading-relaxed">
+                "We define this as a community where individuals are loved and known without pretense. It is an environment where we dismantle the symbolic curtains of our digital devices and our polished 'good fronts'."
+            </p>
+            
+            <div class="grid md:grid-cols-3 gap-8 text-left">
+                <div class="p-8 border border-slate-100 rounded-2xl hover:border-blue-200 transition">
+                    <i class="fas fa-shield-alt text-3xl text-blue-500 mb-4"></i>
+                    <h4 class="text-xl font-bold mb-2">No Judgment</h4>
+                    <p class="text-slate-600">Gentleness and grace define our space. We share victories and struggles without fear.</p>
+                </div>
+                <div class="p-8 border border-slate-100 rounded-2xl hover:border-blue-200 transition">
+                    <i class="fas fa-tools text-3xl text-blue-500 mb-4"></i>
+                    <h4 class="text-xl font-bold mb-2">No Fixing</h4>
+                    <p class="text-slate-600">We don't offer a laundry list of advice. We commit to simply listening and being present.</p>
+                </div>
+                <div class="p-8 border border-slate-100 rounded-2xl hover:border-blue-200 transition">
+                    <i class="fas fa-lock text-3xl text-blue-500 mb-4"></i>
+                    <h4 class="text-xl font-bold mb-2">Confidentiality</h4>
+                    <p class="text-slate-600">Strict commitment to safety ensures that true vulnerability can happen without risk.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resource Library -->
+    <section id="resources" class="py-20 bg-slate-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-end mb-12">
+                <div>
+                    <h2 class="text-3xl font-bold mb-2">Resource Library</h2>
+                    <p class="text-slate-400">Curated materials to support your journey.</p>
+                </div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- For Men -->
+                <div class="bg-white/5 p-6 rounded-2xl border border-white/10">
+                    <h4 class="text-blue-400 font-bold mb-4 uppercase tracking-wider text-xs">For Men</h4>
+                    <ul class="space-y-4">
+                        <li class="flex items-center gap-3">
+                            <i class="fas fa-file-pdf text-red-400"></i>
+                            <span>5 Steps to Freedom Guide</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fas fa-book text-blue-400"></i>
+                            <span>Proven Men 12-Week Workbook</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fas fa-headphones text-green-400"></i>
+                            <span>Pure Desire Podcast</span>
+                        </li>
+                    </ul>
+                </div>
+                <!-- For Women -->
+                <div class="bg-white/5 p-6 rounded-2xl border border-white/10">
+                    <h4 class="text-rose-400 font-bold mb-4 uppercase tracking-wider text-xs">For Women</h4>
+                    <ul class="space-y-4">
+                        <li class="flex items-center gap-3">
+                            <i class="fas fa-file-pdf text-red-400"></i>
+                            <span>7 Keys to Betrayal Trauma</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fas fa-book text-rose-400"></i>
+                            <span>Betrayal & Beyond Study</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fas fa-sun text-orange-400"></i>
+                            <span>Proven Wives Daily Devotional</span>
+                        </li>
+                    </ul>
+                </div>
+                <!-- For Leaders -->
+                <div class="bg-white/5 p-6 rounded-2xl border border-white/10">
+                    <h4 class="text-emerald-400 font-bold mb-4 uppercase tracking-wider text-xs">For Leaders</h4>
+                    <ul class="space-y-4">
+                        <li class="flex items-center gap-3">
+                            <i class="fas fa-clipboard-check text-emerald-400"></i>
+                            <span>Group Leader Checklist</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fas fa-users text-blue-400"></i>
+                            <span>Church Without Curtains Model</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fas fa-pray text-purple-400"></i>
+                            <span>Restorative Prayer Guide</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Help / Prayer Section -->
+    <section id="get-help" class="py-20 bg-white">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="mb-12">
+                <i class="fas fa-hands-praying text-6xl text-blue-600 mb-6"></i>
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Request Prayer or Support</h2>
+                <p class="text-slate-600">Whether you need immediate prayer or want to join a group, we are here to listen.</p>
+            </div>
+            <form class="space-y-4">
+                <div class="grid md:grid-cols-2 gap-4">
+                    <input type="text" placeholder="First Name" class="w-full p-4 bg-slate-50 border border-slate-200 rounded-xl focus:ring-2 focus:ring-blue-500 outline-none">
+                    <input type="email" placeholder="Email Address" class="w-full p-4 bg-slate-50 border border-slate-200 rounded-xl focus:ring-2 focus:ring-blue-500 outline-none">
+                </div>
+                <select class="w-full p-4 bg-slate-50 border border-slate-200 rounded-xl focus:ring-2 focus:ring-blue-500 outline-none">
+                    <option>I am seeking help for myself</option>
+                    <option>I am seeking support as a spouse</option>
+                    <option>I am a leader looking for resources</option>
+                    <option>I just need prayer</option>
+                </select>
+                <textarea rows="4" placeholder="How can we help you?" class="w-full p-4 bg-slate-50 border border-slate-200 rounded-xl focus:ring-2 focus:ring-blue-500 outline-none"></textarea>
+                <button type="button" class="w-full py-4 bg-blue-600 text-white rounded-xl font-bold text-lg hover:bg-blue-700 transition shadow-lg">Send Request</button>
+            </form>
+            <p class="mt-6 text-xs text-slate-400">Your privacy is our priority. All communications are confidential.</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 bg-slate-50 border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-8">
+            <div class="text-center md:text-left">
+                <span class="text-xl font-bold text-blue-900">FREEDOM<span class="text-blue-500">PATH</span></span>
+                <p class="text-sm text-slate-500 mt-2">&copy; 2026 The Freedom Path. Built on Grace.</p>
+            </div>
+            <div class="flex gap-6">
+                <a href="#" class="text-slate-400 hover:text-blue-600"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" class="text-slate-400 hover:text-blue-600"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="text-slate-400 hover:text-blue-600"><i class="fab fa-youtube"></i></a>
+            </div>
+            <div class="text-sm text-slate-400">
+                Inspired by Pure Desire, Proven Men, and Neil T. Anderson.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function scrollToId(id) {
+            document.getElementById(id).scrollIntoView({ behavior: 'smooth' });
+        }
+    </script>
+</body>
+</html>
